@@ -1,0 +1,11 @@
+data,jogador,foi_academia,nota_academia,alimentacao,leitura,estudos,pontuacao_dia,classificacao_dia
+23/11/2026,Voce,true,3,3,10,10,77,Dentro da Meta
+23/11/2026,Namorada,true,4,4,0,30,96,Dentro da Meta
+24/11/2026,Voce,true,4,4,0,0,66,Dentro da Meta
+24/11/2026,Namorada,true,4,2,0,30,84,Dentro da Meta
+25/11/2026,Voce,false,0,2,15,30,47,Morto
+25/11/2026,Namorada,false,0,3,0,15,33,Morto
+26/11/2026,Voce,true,4,5,0,30,102,Alta Performance
+26/11/2026,Namorada,false,0,3,0,20,38,Morto
+27/11/2026,Voce,true,3,4,20,30,113,Alta Performance
+27/11/2026,Namorada,true,5,4,0,30,99,Dentro da Meta
